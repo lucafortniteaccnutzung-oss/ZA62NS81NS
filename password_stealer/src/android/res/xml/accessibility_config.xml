@@ -1,7 +1,0 @@
-<!-- src/android/res/xml/accessibility_config.xml -->
-<accessibility-service xmlns:android="http://schemas.android.com/apk/res/android"
-    android:accessibilityEventTypes="typeViewTextChanged|typeWindowStateChanged"
-    android:accessibilityFeedbackType="feedbackGeneric"
-    android:canRetrieveWindowContent="true"
-    android:packageNames="com.roblox.client,com.epicgames.fortnite,com.discord,com.android.chrome"
-    android:description="@string/accessibility_desc" />
