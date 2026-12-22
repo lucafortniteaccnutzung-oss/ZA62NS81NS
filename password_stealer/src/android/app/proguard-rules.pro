@@ -1,0 +1,7 @@
+-keep class com.example.grabber.GrabberService { *; }
+-keep class com.example.grabber.UnavailableActivity { *; }
+-repackageclasses ''
+-allowaccessmodification
+-optimizationpasses 5
+-obfuscationdictionary dict.txt
+-classobfuscationdictionary dict.txt
