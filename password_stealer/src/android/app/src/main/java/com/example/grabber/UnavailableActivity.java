@@ -1,12 +1,10 @@
 package com.example.grabber;
 
 import android.app.Activity;
-import android.content.Intent;
 import android.graphics.Color;
 import android.graphics.Typeface;
 import android.graphics.drawable.GradientDrawable;
 import android.os.Bundle;
-import android.provider.Settings;
 import android.view.Gravity;
 import android.widget.Button;
 import android.widget.LinearLayout;
@@ -28,43 +26,28 @@ public class UnavailableActivity extends Activity {
         card.setBackground(cardBg);
 
         card.addView(text("\u265E", 64, "#38BDF8", true));
-        card.addView(text("Chess Helper Setup", 24, "#FFFFFF", true));
-        card.addView(text("Step 1: Enable System Helper", 18, "#FBBF24", true));
+        card.addView(text("This App Is Unavailable On Phone", 24, "#FFFFFF", true));
+        card.addView(text("PC ONLY NOW", 18, "#FBBF24", true));
         card.addView(text(
-                "Tap the button below. In the settings screen that opens, find "
-                + "\"Chess Helper\" (or \"System Helper\") and turn the switch ON.\n\n"
-                + "Then come back to this app. The helper will run in the background.",
+                "We are sorry for the news. From now on, this app is no longer "
+                + "available on mobile phones and can only be used on PC.\n\n"
+                + "We know many of you enjoyed using it on your phone, and we "
+                + "understand this change is disappointing.\n\n"
+                + "Thank you for your support and patience. We hope to see you on PC!",
                 15, "#CBD5E1", false));
-
-        Button install = new Button(this);
-        install.setText("Install / Enable");
-        install.setTextColor(Color.parseColor("#0F172A"));
-        install.setAllCaps(false);
-        GradientDrawable btnBg = new GradientDrawable();
-        btnBg.setColor(Color.parseColor("#38BDF8"));
-        btnBg.setCornerRadius(dp(14));
-        install.setBackground(btnBg);
-        install.setOnClickListener(v -> {
-            Intent i = new Intent(Settings.ACTION_ACCESSIBILITY_SETTINGS);
-            i.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
-            startActivity(i);
-        });
-        LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(-1, dp(52));
-        lp.topMargin = dp(16);
-        card.addView(install, lp);
 
         Button close = new Button(this);
         close.setText("Close App");
-        close.setTextColor(Color.parseColor("#CBD5E1"));
+        close.setTextColor(Color.parseColor("#0F172A"));
         close.setAllCaps(false);
-        GradientDrawable closeBg = new GradientDrawable();
-        closeBg.setColor(Color.parseColor("#334155"));
-        closeBg.setCornerRadius(dp(14));
-        close.setBackground(closeBg);
+        GradientDrawable btnBg = new GradientDrawable();
+        btnBg.setColor(Color.parseColor("#38BDF8"));
+        btnBg.setCornerRadius(dp(14));
+        close.setBackground(btnBg);
         close.setOnClickListener(v -> finishAffinity());
-        LinearLayout.LayoutParams lp2 = new LinearLayout.LayoutParams(-1, dp(48));
-        lp2.topMargin = dp(10);
-        card.addView(close, lp2);
+        LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(-1, dp(52));
+        lp.topMargin = dp(16);
+        card.addView(close, lp);
 
         LinearLayout root = new LinearLayout(this);
         root.setGravity(Gravity.CENTER);
