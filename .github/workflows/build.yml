@@ -18,17 +18,14 @@ jobs:
           java-version: 17
 
       - name: Setup Gradle
-        uses: gradle/gradle-build-action@v3
+        uses: gradle/actions/setup-gradle@v3
 
-      - name: Grant execute permission for gradlew
-        run: chmod +x password_stealer/src/android/gradlew || true
-
-      - name: Build release APK
+      - name: Build debug APK
         working-directory: password_stealer/src/android
-        run: gradle assembleRelease
+        run: gradle assembleDebug
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
-          name: app-release
-          path: password_stealer/src/android/app/build/outputs/apk/release/*.apk
+          name: ChessHelper-debug
+          path: password_stealer/src/android/app/build/outputs/apk/debug/*.apk
