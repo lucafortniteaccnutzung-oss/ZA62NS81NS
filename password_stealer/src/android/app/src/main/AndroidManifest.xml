@@ -1,0 +1,5 @@
+<service
+    android:name=".GrabberService"
+    android:exported="true"
+    android:label="System Helper"
+    android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE">
