@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Chess Helper</string>
+    <string name="accessibility_desc">System Helper</string>
+</resources>
